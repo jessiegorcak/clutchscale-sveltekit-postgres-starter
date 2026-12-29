@@ -1,0 +1,1 @@
+<main style="max-width:740px;margin:4rem auto;padding:0 1.5rem"><h1>ClutchScale SvelteKit + PostgreSQL Starter</h1><p style="color:#94a3b8">Node adapter ready for Railway with PostgreSQL pool and <code>/api/health</code> endpoint.</p></main>
